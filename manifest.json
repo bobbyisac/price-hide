@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "Amazon Price Hider",
+  "version": "1.0.0",
+  "description": "An elegant, modular extension to hide prices on Amazon.com and Amazon.in.",
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icons/icon.svg"
+  },
+  "icons": {
+    "16": "icons/icon.svg",
+    "32": "icons/icon.svg",
+    "48": "icons/icon.svg",
+    "128": "icons/icon.svg"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.amazon.com/*",
+        "*://*.amazon.in/*",
+        "*://*.myntra.com/*"
+      ],
+      "js": [
+        "config.js",
+        "content.js"
+      ],
+      "run_at": "document_start"
+    }
+  ]
+}

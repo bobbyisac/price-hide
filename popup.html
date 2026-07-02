@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amazon Price Hider</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="app-container">
+    <header class="app-header">
+      <div class="logo-container">
+        <!-- SVG Logo -->
+        <svg class="app-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="32" height="32">
+          <defs>
+            <linearGradient id="logo-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" style="stop-color:#6366f1;stop-opacity:1" />
+              <stop offset="100%" style="stop-color:#4f46e5;stop-opacity:1" />
+            </linearGradient>
+          </defs>
+          <circle cx="64" cy="64" r="60" fill="url(#logo-grad)" />
+          <path d="M28 64C28 64 43 36 64 36C85 36 100 64 100 64C100 64 85 92 64 92C43 92 28 64 28 64Z" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+          <circle cx="64" cy="64" r="14" fill="#ffffff" />
+          <line x1="32" y1="32" x2="96" y2="96" stroke="#ef4444" stroke-width="10" stroke-linecap="round" />
+          <line x1="32" y1="32" x2="96" y2="96" stroke="#ffffff" stroke-width="6" stroke-linecap="round" />
+        </svg>
+        <h1 class="app-title">Price Hider</h1>
+      </div>
+      <p class="app-subtitle">Declutter your shopping experience</p>
+    </header>
+
+    <!-- Active Tab Status Banner -->
+    <div id="active-tab-banner" class="status-banner hidden">
+      <span class="pulse-dot"></span>
+      <span id="active-site-text" class="status-text">Active on this page</span>
+    </div>
+
+    <main class="app-content">
+      <div class="section-title">Supported Sites</div>
+      <div id="sites-list" class="sites-list">
+        <!-- Dynamically populated by popup.js -->
+        <div class="loading-state">Loading configuration...</div>
+      </div>
+    </main>
+
+    <footer class="app-footer">
+      <span>v1.0.0</span>
+      <span class="footer-dot">•</span>
+      <span class="modular-badge">Modular Engine</span>
+    </footer>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

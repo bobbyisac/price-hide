@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366f1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4f46e5;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Background Circle with Gradient -->
+  <circle cx="64" cy="64" r="60" fill="url(#grad)" />
+  <!-- Eye Outline -->
+  <path d="M28 64C28 64 43 36 64 36C85 36 100 64 100 64C100 64 85 92 64 92C43 92 28 64 28 64Z" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Pupil -->
+  <circle cx="64" cy="64" r="14" fill="#ffffff" />
+  <!-- Slash indicating 'hidden' -->
+  <line x1="32" y1="32" x2="96" y2="96" stroke="#ef4444" stroke-width="10" stroke-linecap="round" />
+  <line x1="32" y1="32" x2="96" y2="96" stroke="#ffffff" stroke-width="6" stroke-linecap="round" />
+</svg>
